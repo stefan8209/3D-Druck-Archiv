@@ -1,0 +1,13 @@
+# Von Python erzeugt
+__pycache__/
+*.pyc
+
+# Eigene Daten von Druckarchiv
+druckarchiv_daten/
+Protokoll *.csv
+Duplikate *.csv
+Importprotokoll*.csv
+
+# Windows
+Thumbs.db
+desktop.ini
