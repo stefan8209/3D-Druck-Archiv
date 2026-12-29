@@ -50,3 +50,7 @@ Unter Windows legt **Einstellungen → „Symbol auf dem Desktop anlegen“** ei
 ## Dank
 
 Die Idee stammt von „STL-Copilot“, einer Docker-Anwendung für das NAS. Druckarchiv ist davon unabhängig neu geschrieben.
+
+## Lizenz
+
+[MIT](LICENSE): Du darfst Druckarchiv frei nutzen, ändern und weitergeben, solange der Lizenztext dabeibleibt. Die Nutzung erfolgt ohne Gewähr. Halte vor dem Archivaufbau und dem ersten Import eine Sicherung deiner Dateien bereit.
