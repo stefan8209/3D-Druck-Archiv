@@ -47,9 +47,6 @@ Unter Windows legt **Einstellungen → „Symbol auf dem Desktop anlegen“** ei
 - RAR- und 7z-Archive kann das Programm nicht öffnen.
 - Die Themen beim Archivaufbau sind Vorschläge anhand der Namen.
 
-## Dank
-
-Die Idee stammt von „STL-Copilot“, einer Docker-Anwendung für das NAS. Druckarchiv ist davon unabhängig neu geschrieben.
 
 ## Lizenz
 
